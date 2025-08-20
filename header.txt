@@ -1,0 +1,136 @@
+logDir = /tmp/
+<Format> name idcode
+<BeginTree>
+<EndTree>
+<BeginTree>
+<Scope> name:tb_noc  type:module
+<Scope> name:x[0]  type:unknown_scope_type
+<Scope> name:y[0]  type:unknown_scope_type
+<Scope> name:tensix_neo_inst  type:unknown_scope_type
+<Scope> name:tb_noc_test_block  type:module
+<Scope> name:overlay_noc_wrap  type:module
+<Scope> name:overlay_noc_niu_router  type:module
+<Scope> name:noc_niu_router_inst  type:module
+<Scope> name:niu  type:module
+<Scope> name:mst_if  type:module
+<Var>  flit_type[2:0]  2
+<Var>  payload[1535:0]  3
+<Var>  unused[7:0]  4
+<Var>  ecc[39:0]  5
+<Var>  list[463:0]  6
+<Var>  unused[7:0]  7
+<Var>  ecc[39:0]  8
+<Var>  list[463:0]  9
+<Var>  payload[511:0]  10
+<Var>  unused[7:0]  4
+<Var>  ecc[39:0]  5
+<Var>  list[463:0]  6
+<Var>  unused[7:0]  7
+<Var>  ecc[39:0]  8
+<Var>  list[463:0]  9
+<Var>  unused[7:0]  11
+<Var>  ecc[39:0]  12
+<Var>  rsvd[207:0]  13
+<Var>  byte_enable[255:0]  14
+<Var>  unused[7:0]  4
+<Var>  ecc[39:0]  5
+<Var>  list[463:0]  6
+<Var>  unused[7:0]  7
+<Var>  ecc[39:0]  8
+<Var>  list[463:0]  9
+<Var>  inline_data[511:0]  10
+<Var>  unused[7:0]  4
+<Var>  ecc[39:0]  5
+<Var>  list[463:0]  6
+<Var>  unused[7:0]  7
+<Var>  ecc[39:0]  8
+<Var>  list[463:0]  9
+<Var>  unused[7:0]  11
+<Var>  ecc[39:0]  12
+<Var>  rsvd[431:0]  15
+<Var>  atomic_data[31:0]  16
+<Var>  unused[7:0]  17
+<Var>  ecc[39:0]  18
+<Var>  rsvd[79:0]  19
+<Var>  rsvd[4:0]  20
+<Var>  axi_resp[1:0]  21
+<Var>  ns[0:0]  22
+<Var>  group_id[3:0]  23
+<Var>  sec_ctrl_level[3:0]  24
+<Var>  at_instrn[3:0]  25
+<Var>  rsvd[7:0]  26
+<Var>  disable_sat  27
+<Var>  data_format[2:0]  28
+<Var>  rsvd3[15:0]  29
+<Var>  at_instrn[3:0]  30
+<Var>  rsvd2[0:0]  31
+<Var>  at_ind_32_src  32
+<Var>  rsvd1[6:0]  33
+<Var>  at_wrap_bit  34
+<Var>  at_ind_32[1:0]  35
+<Var>  len[31:0]  36
+<Var>  rsvd[29:0]  37
+<Var>  strided_skip_y[1:0]  38
+<Var>  strided_keep_y[1:0]  39
+<Var>  strided_skip_x[1:0]  40
+<Var>  strided_keep_x[1:0]  41
+<Var>  quad_excl_dir_y  42
+<Var>  quad_excl_dir_x  43
+<Var>  quad_excl_coord_y[5:0]  44
+<Var>  quad_excl_coord_x[5:0]  45
+<Var>  quad_excl_enable  46
+<Var>  brcst_end_node[5:0]  47
+<Var>  brcst_active_node  48
+<Var>  brcst_ctrl_state[1:0]  49
+<Var>  brcst_src_include  50
+<Var>  brcst_xy_bit  51
+<Var>  rsvd[21:0]  52
+<Var>  dyn_routing_index[4:0]  53
+<Var>  cmd_force_dim_routing  54
+<Var>  cmd_pkt_tag_id[3:0]  55
+<Var>  rsvd_bit  56
+<Var>  cmd_port_req_mask[4:0]  57
+<Var>  rsvd_resp_vc[1:0]  58
+<Var>  resp_static_vc[3:0]  59
+<Var>  rsvd_req_vc[1:0]  60
+<Var>  cmd_static_vc[3:0]  61
+<Var>  cmd_snoop_bit  62
+<Var>  cmd_flush_bit  63
+<Var>  cmd_l1_acc_at_en  64
+<Var>  cmd_dyna_routing_en  65
+<Var>  cmd_mem_rd_drop_ack  66
+<Var>  cmd_path_reserve  67
+<Var>  cmd_linked_bit  68
+<Var>  cmd_brcst_bit  69
+<Var>  cmd_resp_marked_bit  70
+<Var>  cmd_wr_inline_64_bit  71
+<Var>  cmd_wr_inline_bit  72
+<Var>  cmd_wr_be_bit  73
+<Var>  cmd_rw_bit  74
+<Var>  cmd_at_cpy_bit  75
+<Var>  rsvd[7:0]  76
+<Var>  bc_start_y_coord[5:0]  77
+<Var>  bc_start_x_coord[5:0]  78
+<Var>  y_coord[5:0]  79
+<Var>  x_coord[5:0]  80
+<Var>  addr[63:0]  81
+<Var>  rsvd[7:0]  82
+<Var>  bc_start_y_coord[5:0]  83
+<Var>  bc_start_x_coord[5:0]  84
+<Var>  y_coord[5:0]  85
+<Var>  x_coord[5:0]  86
+<Var>  addr[63:0]  87
+<Var>  i_ovl_req_flit_vld  88
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<Upscope>
+<EndTree>
+<BeginTree>
+<EndTree>

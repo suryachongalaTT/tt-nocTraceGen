@@ -1,0 +1,5 @@
+*.fsdb
+*.log
+output/
+*.csv
+__pycache__
