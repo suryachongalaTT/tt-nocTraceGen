@@ -15,7 +15,7 @@ def main():
     else:
         print("dump_signal executable found")
     # Check if input file exists
-    input_file = "/proj_sw/user_dev/schongala/work/ParseFsdb/niu_mst_if_input.fsdb"
+    input_file = "/proj_sw/user_dev/schongala/work/ParseFsdb/all_reads/niu_0_0_mst_input.fsdb"
     if not os.path.exists(input_file):
         print(f"Error: Input file not found: {input_file}")
         sys.exit(1)

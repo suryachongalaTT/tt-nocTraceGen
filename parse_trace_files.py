@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+from math import ceil
 import re
 import os
 import sys
@@ -197,8 +198,10 @@ class ParseTraceFile:
                 for timestamp in timestamps:
                     # Check if signal 88 exists at this timestamp and has value 0x1
                     if 88 in all_data[timestamp] and all_data[timestamp][88] == '0x1':
-                        row = [str(timestamp)]
-                        print(f"Adding row for timestamp {timestamp} (signal 88 = 0x1)")
+                        #timestampe is in femtoseconds so convert to nanoseconds
+                        timestamp_ns = round(timestamp / pow(10, 6))
+                        row = [str(timestamp_ns)]
+                        print(f"Adding row for timestamp {timestamp_ns} (signal 88 = 0x1)")
                         
                         # Add value for each signal
                         for signal_id in signal_ids:
