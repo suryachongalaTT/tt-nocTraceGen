@@ -11,14 +11,15 @@ class ParseTraceFile:
     def __init__(self, signal_map, signal_list=None):
         self.signal_map = signal_map
         self.work_dir = "/proj_sw/user_dev/schongala/work/ParseFsdb"
-        self.output_csv = "/proj_sw/user_dev/schongala/work/ParseFsdb/signal_data.csv"
+        #self.output_csv = "/proj_sw/user_dev/schongala/work/ParseFsdb/signal_data.csv"
         # Default to signal 36 + signals 54-88 if not provided
         if signal_list is None:
             signal_list = [36] + list(range(54, 89))
         self.signal_list = signal_list
 
-    def processTraceFile(self):
+    def processTraceFile(self, output_file):
         # Step 2: Find trace files
+        self.output_csv = output_file
         print("Step 2: Finding trace files...")
         trace_files = self.find_trace_files(self.work_dir, self.signal_list)
         
